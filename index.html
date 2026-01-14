@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">My Portfolio</h1>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="home-section">
+        <div class="container">
+            <div class="home-content">
+                <div class="profile-image-container">
+                    <img src="https://via.placeholder.com/300" alt="Profile Picture" class="profile-image" id="profileImage">
+                    <button class="upload-btn" onclick="document.getElementById('imageUpload').click()">Change Image</button>
+                    <input type="file" id="imageUpload" accept="image/*" style="display: none;" onchange="handleImageUpload(event)">
+                </div>
+                <div class="about-me">
+                    <h2>About Me</h2>
+                    <div class="info-form">
+                        <form id="aboutForm">
+                            <div class="form-group">
+                                <label for="name">Name:</label>
+                                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email:</label>
+                                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number:</label>
+                                <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message:</label>
+                                <textarea id="message" name="message" rows="4" placeholder="Tell us about yourself..." required></textarea>
+                            </div>
+                            <button type="submit" class="submit-btn">Save Information</button>
+                        </form>
+                    </div>
+                    <div class="display-info" id="displayInfo" style="display: none;">
+                        <h3 id="displayName"></h3>
+                        <p><strong>Email:</strong> <span id="displayEmail"></span></p>
+                        <p><strong>Phone:</strong> <span id="displayPhone"></span></p>
+                        <p><strong>Message:</strong> <span id="displayMessage"></span></p>
+                        <button class="edit-btn" onclick="editInfo()">Edit Information</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2>Services I Offer</h2>
+            <div class="services-content">
+                <div class="services-list-container">
+                    <h3>My Services</h3>
+                    <ul class="services-list" id="servicesList">
+                        <li>Web Development</li>
+                    </ul>
+                    <div class="add-service-form">
+                        <h4>Add New Service</h4>
+                        <form id="serviceForm">
+                            <div class="form-group">
+                                <input type="text" id="serviceInput" placeholder="Enter service name" required>
+                            </div>
+                            <button type="submit" class="submit-btn">Add Service</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p>Feel free to reach out for any inquiries or collaborations!</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 My Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
